@@ -1,0 +1,16 @@
+{
+  "name": "GitHub",
+  "description": "Read and change repositories, issues and pull requests with your own GitHub access. Bots can also push commits and merge.",
+  "category": "Coding",
+  "developer": "GitHub",
+  "auth": "apiKey",
+  "transport": "http",
+  "url": "https://api.githubcopilot.com/mcp/",
+  "headers": [{ "name": "Authorization", "label": "Personal access token", "prefix": "Bearer ", "placeholder": "ghp_..." }],
+  "getKeyUrl": "https://github.com/settings/personal-access-tokens/new",
+  "examplePrompts": ["Which pull requests are waiting for me?", "Open an issue for the bug we just found.", "Why are the checks failing on my last pull request?"],
+  "website": "https://github.com",
+  "docsUrl": "https://github.com/github/github-mcp-server",
+  "privacyUrl": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement",
+  "termsUrl": "https://docs.github.com/site-policy/github-terms/github-terms-of-service"
+}

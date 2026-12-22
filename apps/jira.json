@@ -1,0 +1,15 @@
+{
+  "name": "Jira",
+  "description": "Find, create and update Jira tickets with your Atlassian account. The same sign-in also covers Confluence pages.",
+  "category": "Productivity",
+  "developer": "Atlassian",
+  "auth": "oauth",
+  "transport": "http",
+  "url": "https://mcp.atlassian.com/v1/mcp",
+  "oauth": { "client": "dynamic" },
+  "examplePrompts": ["Which tickets are assigned to me?", "Turn this bug into a ticket.", "Sum up what moved in the current sprint."],
+  "website": "https://www.atlassian.com/software/jira",
+  "docsUrl": "https://github.com/atlassian/atlassian-mcp-server",
+  "privacyUrl": "https://www.atlassian.com/legal/privacy-policy",
+  "termsUrl": "https://www.atlassian.com/legal/atlassian-customer-agreement"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitLab",
+  "description": "Work with projects, issues, merge requests and pipelines on GitLab.com with your own access. Bots can change what your account can change.",
+  "category": "Coding",
+  "developer": "GitLab",
+  "auth": "oauth",
+  "transport": "http",
+  "url": "https://gitlab.com/api/v4/mcp",
+  "oauth": { "client": "dynamic", "scopes": ["mcp"] },
+  "examplePrompts": ["Which merge requests need my review?", "What broke in the latest pipeline?", "Create an issue with the steps to reproduce this bug."],
+  "website": "https://about.gitlab.com",
+  "docsUrl": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+  "privacyUrl": "https://about.gitlab.com/privacy/",
+  "termsUrl": "https://about.gitlab.com/terms/"
+}
