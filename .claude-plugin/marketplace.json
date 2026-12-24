@@ -6,5 +6,13 @@
     "description": "Bots and skills for havel, published from the app. Also installable as Claude Code plugins.",
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "category": "Productivity",
+      "description": "Keeps your bots, skills and workflows in your own private GitHub repository, and brings them back on a new computer.",
+      "name": "backup",
+      "source": "./plugins/backup",
+      "version": "1.0.0"
+    }
+  ]
 }

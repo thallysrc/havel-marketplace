@@ -1,0 +1,9 @@
+{
+  "author": {
+    "name": "Thallys Rodrigues Costa"
+  },
+  "description": "Keeps your bots, skills and workflows in your own private GitHub repository, and brings them back on a new computer.",
+  "license": "MIT",
+  "name": "backup",
+  "version": "1.0.0"
+}
